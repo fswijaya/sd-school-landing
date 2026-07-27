@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/*
+  Playful education palette
+  Primary  — vibrant sky blue (friendly, energetic, trustworthy)
+  Accent   — sunny amber (playful, achievement, kid-warm)
+  Coral    — warm sunset pop for highlights
+  Neutral  — warm slate with soft cream surfaces
+  Indigo   — deep playful navy for dark sections
+*/
+@theme {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand sky-blue scale — bright & friendly */
+  --color-brand-50: #ecfbff;
+  --color-brand-100: #d2f3ff;
+  --color-brand-200: #b3e8ff;
+  --color-brand-300: #7dd6ff;
+  --color-brand-400: #38bdff;
+  --color-brand-500: #0aa3f0;
+  --color-brand-600: #0084d1;
+  --color-brand-700: #086aac;
+  --color-brand-800: #0f5988;
+  --color-brand-900: #134a70;
+  --color-brand-950: #0c3050;
+
+  /* Sunny amber accent scale — playful & warm */
+  --color-gold-50: #fff8e6;
+  --color-gold-100: #ffefbf;
+  --color-gold-200: #ffe085;
+  --color-gold-300: #ffcc4d;
+  --color-gold-400: #ffb826;
+  --color-gold-500: #f5930a;
+  --color-gold-600: #d97306;
+  --color-gold-700: #b4540a;
+
+  /* Coral pop — secondary warm accent */
+  --color-coral-400: #ff8a6b;
+  --color-coral-500: #ff6a47;
+
+  /* Semantic aliases */
+  --color-primary: #0084d1;
+  --color-primary-hover: #086aac;
+  --color-accent: #f5930a;
+  --color-heading: #1e293b;
+  --color-body: #5a6877;
+  --color-border: #f1ecf2;
+  --color-surface: #fffbf5;
+  --color-navy: #1e1b4b;
+  --color-navy-mid: #2a3a7a;
+  --color-navy-light: #3a4a9a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-body);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--color-gold-400) 35%, transparent);
+  color: var(--color-heading);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff7e8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-300);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-500);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Subtle dotted grid pattern for hero — playful */
+.hero-grid {
+  background-image:
+    radial-gradient(circle, rgb(0 132 209 / 0.08) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+/* Premium gradient mesh — sky + sunny amber + coral */
+.gradient-mesh {
+  background:
+    radial-gradient(ellipse 80% 50% at 18% 38%, rgb(56 189 255 / 0.18), transparent 55%),
+    radial-gradient(ellipse 55% 40% at 82% 18%, rgb(255 184 38 / 0.16), transparent 50%),
+    radial-gradient(ellipse 50% 35% at 55% 85%, rgb(255 138 107 / 0.10), transparent 55%);
+}
+
+/* Soft warm section surface */
+.bg-surface {
+  background-color: var(--color-surface);
+}
